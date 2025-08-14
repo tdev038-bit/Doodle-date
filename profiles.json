@@ -1,0 +1,159 @@
+[
+  {
+    "id": 801,
+    "name": "Aarav",
+    "age": 23,
+    "city": "Mumbai",
+    "bio": "Tea addict. Code + cricket. Sushi explorer.",
+    "interests": [
+      "sushi",
+      "cricket",
+      "coffee",
+      "standup"
+    ],
+    "photos": [
+      "assets/profile1.png",
+      "assets/profile2.png",
+      "assets/profile3.png"
+    ],
+    "prompts": [
+      {
+        "q": "Two truths and a lie",
+        "a": "I can solve a Rubik\u2019s cube in 45s, I love sushi, I hate beaches."
+      },
+      {
+        "q": "Green flags",
+        "a": "Kindness, memes, and being on time."
+      }
+    ],
+    "likesYou": true
+  },
+  {
+    "id": 802,
+    "name": "Ira",
+    "age": 22,
+    "city": "Delhi",
+    "bio": "Design nerd. Plant mom. Pasta critic.",
+    "interests": [
+      "pasta",
+      "art",
+      "yoga",
+      "coffee"
+    ],
+    "photos": [
+      "assets/profile2.png",
+      "assets/profile1.png"
+    ],
+    "prompts": [
+      {
+        "q": "Unusual skills",
+        "a": "Spotting bad kerning from 10 meters."
+      },
+      {
+        "q": "Perfect Sunday",
+        "a": "Sketching + chai at Lodhi Garden."
+      }
+    ],
+    "likesYou": false
+  },
+  {
+    "id": 803,
+    "name": "Kabir",
+    "age": 24,
+    "city": "Bengaluru",
+    "bio": "Full\u2011stack dev. Burger philosopher. Park picnics.",
+    "interests": [
+      "burger",
+      "react",
+      "gaming",
+      "chai"
+    ],
+    "photos": [
+      "assets/profile3.png",
+      "assets/profile1.png",
+      "assets/profile2.png"
+    ],
+    "prompts": [
+      {
+        "q": "Most spontaneous thing",
+        "a": "Night bus to Gokarna for sunrise coding."
+      }
+    ],
+    "likesYou": true
+  },
+  {
+    "id": 804,
+    "name": "Meera",
+    "age": 21,
+    "city": "Jaipur",
+    "bio": "Bookworm. Badminton. Dessert before mains.",
+    "interests": [
+      "dessert",
+      "books",
+      "dosa",
+      "hiking"
+    ],
+    "photos": [
+      "assets/profile1.png",
+      "assets/profile3.png"
+    ],
+    "prompts": [
+      {
+        "q": "Pet peeves",
+        "a": "Spoilers without warning."
+      },
+      {
+        "q": "Let\u2019s make sure we",
+        "a": "Plan one goofy date a month."
+      }
+    ],
+    "likesYou": false
+  },
+  {
+    "id": 805,
+    "name": "Zoya",
+    "age": 23,
+    "city": "Lucknow",
+    "bio": "Street photographer. Chaat evangelist.",
+    "interests": [
+      "chaat",
+      "photography",
+      "tea"
+    ],
+    "photos": [
+      "assets/profile2.png",
+      "assets/profile3.png"
+    ],
+    "prompts": [
+      {
+        "q": "Biggest risk",
+        "a": "Quit a job to backpack the Northeast."
+      }
+    ],
+    "likesYou": true
+  },
+  {
+    "id": 806,
+    "name": "Anya",
+    "age": 22,
+    "city": "Hyderabad",
+    "bio": "Live music + long walks. Obsessed with biryani and desserts.",
+    "interests": [
+      "biryani",
+      "music",
+      "dessert",
+      "coffee"
+    ],
+    "photos": [
+      "assets/profile3.png",
+      "assets/profile1.png"
+    ],
+    "prompts": [
+      {
+        "q": "Hot take",
+        "a": "Pineapple on pizza is acceptable with good cheese only."
+      }
+    ],
+    "likesYou": true
+  }
+]
